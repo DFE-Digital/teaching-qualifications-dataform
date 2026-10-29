@@ -1,6 +1,6 @@
 config {
     type: "assertion",
-    description: "This assertion checks if our main tables in the Becoming a Teacher project are missing metadata information. If this alert fires, either add in the meta description or contact the relevant team to add in the description.",
+    description: "This assertion checks if our main tables in the Teaching qualifications project are missing metadata information. If this alert fires, either add in the meta description or contact the relevant team to add in the description.",
     dependencies: []
 }
 
